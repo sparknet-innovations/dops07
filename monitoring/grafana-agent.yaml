@@ -1,0 +1,13 @@
+server:
+  http_listen_port: 12345
+
+metrics:
+  global:
+    scrape_interval: 15s
+  configs: []
+  
+remote_write:
+  - url: https://prometheus-blocks-prod.grafana.net/api/prom/push
+    basic_auth:
+      username: <instance_id>
+      password: <api_key>
